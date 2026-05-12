@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Client Name 1",
+    "profession": "Profession",
+    "text": "Namrata Universal provided excellent service and delivered our project on time. Their team is highly professional and skilled.",
+    "image": "images/testimonial-1.jpg"
+  },
+  {
+    "name": "Client Name 2",
+    "profession": "Profession",
+    "text": "The web development solutions provided by Namrata Universal have significantly helped our business grow. Highly recommended!",
+    "image": "images/testimonial-2.jpg"
+  },
+  {
+    "name": "Client Name 3",
+    "profession": "Profession",
+    "text": "Great experience working with them. They understood our requirements perfectly and provided a custom solution that fits our needs.",
+    "image": "images/testimonial-3.jpg"
+  }
+]

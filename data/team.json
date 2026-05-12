@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Member Name 1",
+    "role": "Chief Executive Officer",
+    "image": "images/team-1.jpg",
+    "social": {
+      "twitter": "#",
+      "facebook": "#",
+      "linkedin": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "name": "Member Name 2",
+    "role": "Project Manager",
+    "image": "images/team-2.jpg",
+    "social": {
+      "twitter": "#",
+      "facebook": "#",
+      "linkedin": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "name": "Member Name 3",
+    "role": "Team Leader",
+    "image": "images/team-3.jpg",
+    "social": {
+      "twitter": "#",
+      "facebook": "#",
+      "linkedin": "#",
+      "instagram": "#"
+    }
+  }
+]

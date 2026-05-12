@@ -1,0 +1,25 @@
+{
+  "heroVideo": "media/video.mp4",
+  "aboutSections": [
+    {
+      "title": "Welcome to the World of Namrata Universal",
+      "text": "Trusted by the world's best organizations, for 12 years and running, it has been delivering smiles to hundreds of IT advisors, developers, users, and business owners. Easy solutions for all difficult IT problems to ensure high availability.",
+      "subtext": "Our biggest strength is our Global Reach. Our ability to cater to any business segments & needs. Our experience enables us create unique products.",
+      "image": "images/about.jpg",
+      "layout": "full"
+    },
+    {
+      "title": "Our Story",
+      "text": "Namrata Group has been serving clients in diverse fields for over 14 years through Namrata Health Care Pvt. Ltd, Namrata Wellness, Namrata Store, Sylister Health Care Pvt. Ltd and Jingle Holiday Bazar Pvt. Ltd.",
+      "image": "images/about-story.jpg",
+      "layout": "half-left"
+    },
+    {
+      "title": "Our Goal",
+      "text": "Improve Efficiency And Provide Better Experience By Our IT Solutions!",
+      "details": "Trusted by the world's best organizations, for 11 years and running, it has been delivering smiles to hundreds of IT advisors, developers, users, and business owners.",
+      "image": "images/about-goal.jpg",
+      "layout": "half-right"
+    }
+  ]
+}

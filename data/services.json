@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Business Portal Development",
+    "link": "https://namratauniversal.com/BusinessPortalDevelopment",
+    "image": "images/web1.jpeg",
+    "description": "At Namrata Universal, we offer mobile-compliant Business Portal Development services leveraging a plethora of frameworks including Drupal, WordPress, Magento, AngularJS and much more."
+  },
+  {
+    "title": "Mobile Application Development",
+    "link": "https://namratauniversal.com/MobileAppService",
+    "image": "images/mapd.jpeg",
+    "description": "We have designed and developed Android apps in categories, and productivity, shopping, social messaging, gaming and entertainment, news and publishing and so on."
+  },
+  {
+    "title": "Website Development",
+    "link": "https://namratauniversal.com/WebsiteDesigningDevelopment",
+    "image": "images/webd.jpeg",
+    "description": "We create websites that appeal to your sense of style, with intuitive layouts and navigation. We also ensure that your website is a search engine friendly so that it attracts customers and sales."
+  },
+  {
+    "title": "Digital Marketing",
+    "link": "https://namratauniversal.com/DigitalMarketingService",
+    "image": "images/digital.png",
+    "description": "Digital marketing connect customers using internet and many types of digital platform such as: Search Engines, Websites, Social Media Marketing, Email Marketing, Mobile apps, Text messaging and Online promoting."
+  },
+  {
+    "title": "Custom Software",
+    "link": "https://namratauniversal.com/Software",
+    "image": "images/cuts.jpeg",
+    "description": "Custom software development is the process of designing, creating, deploying and maintaining software for a specific set of users, functions. We offer quality and valuable price in our software and services without sacrificing quality."
+  },
+  {
+    "title": "Graphic Designing",
+    "link": "https://namratauniversal.com/GraphicDesigningService",
+    "image": "images/gd.jpeg",
+    "description": "Graphic design is the most common way of making visual content. The specialty of visual communicate is fundamental, especially for brands looking to connect with their target audience, and graphic design is the perfect solution."
+  },
+  {
+    "title": "App Design",
+    "link": "https://namratauniversal.com/AppDesigning",
+    "image": "images/apd.jpeg",
+    "description": "Our experts cover an entire cycle of mobile app development, including business analysis, UX/UI design and development of your mobile application From ideation to final polish, our UX/UI design process."
+  },
+  {
+    "title": "SEO",
+    "link": "https://namratauniversal.com/SEOService",
+    "image": "images/seo.png",
+    "description": "SEO stands for search engine optimization. Namrata Universal Provides best Search engine optimization services. SEO is the most common way of doing whatever it takes to help a site or piece of content position higher on Google."
+  }
+]

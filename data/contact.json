@@ -1,0 +1,17 @@
+{
+  "address": {
+    "headOffice": "3C, A1 Sector 10, Noida, Uttar Pradesh, India",
+    "branchOffice1": "2nd floor plot no.-64 Block-F, Sector-8 Noida, Uttar Pradesh, India",
+    "branchOffice2": "Plot No-827 1st Floor Shalimar Garden, Extension-1 Ghaziabad, UP"
+  },
+  "phones": ["+918506922777", "+918506944777"],
+  "landline": "01203174973",
+  "emails": ["info@namratauniversal.com", "namratauniversal@gmail.com"],
+  "social": {
+    "twitter": "https://twitter.com/NamrataUni",
+    "facebook": "https://www.facebook.com/namratauniversal01/",
+    "linkedin": "https://www.linkedin.com/company/namrata-universal/",
+    "instagram": "https://www.instagram.com/namratauniversal/"
+  },
+  "copyright": "Copyright © 2026 Namrata Universal All Rights Reserved."
+}

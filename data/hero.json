@@ -1,0 +1,23 @@
+[
+  {
+    "image": "images/carousel-1.jpg",
+    "title": "Welcome to Namrata Universal",
+    "subtitle": "Best Web Development & Website Design Company in Noida",
+    "btnText": "Get Started",
+    "btnLink": "#"
+  },
+  {
+    "image": "images/carousel-2.jpg",
+    "title": "Innovative IT Solutions",
+    "subtitle": "Custom Software, Mobile Apps & Digital Marketing",
+    "btnText": "Learn More",
+    "btnLink": "#"
+  },
+  {
+    "image": "images/carousel-3.jpg",
+    "title": "Expert Team of Developers",
+    "subtitle": "Delivering High-Quality Solutions Worldwide",
+    "btnText": "Contact Us",
+    "btnLink": "#"
+  }
+]
